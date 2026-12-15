@@ -18,7 +18,7 @@ public class OpenAPIConfig {
     public OpenAPI customOpenAPI() {
         return new OpenAPI()
                 .servers(List.of(
-                        new Server().url("https://morago-royonem.up.railway.app").description("Production"),
+                        new Server().url("https://morago.onrender.com").description("Production"),
                         new Server().url("http://localhost:8080").description("Local")
                 ))
                 .info(new Info()
